@@ -16,6 +16,11 @@ own analog FPV camera, computed on a laptop and sent up the normal RC link.
    ▼
  RAPTOR policy (GRU, 100 Hz)  ──>  4 motor commands
 ```
+## Demo
+
+
+https://github.com/user-attachments/assets/ed079aca-9c2c-4e00-86f9-ca0c7dc42e6e
+
 
 ## Status
 
